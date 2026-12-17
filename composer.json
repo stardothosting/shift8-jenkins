@@ -10,7 +10,7 @@
         }
     ],
     "require": {
-        "nesbot/carbon": "^2.46",
+        "nesbot/carbon": "^3.15",
         "symfony/polyfill-mbstring": "1.20.0"
     },
     "config": {
